@@ -2,7 +2,7 @@
 
 > 只收录 DeepSeek 官方原版（`download.deepseek.com`），不收社区版。
 > 主站：https://dsh.olandev.com/ ｜ GitHub 镜像：https://github.com/olansoft/dsh-desktop-downloads
-> 最后核查：2026-12-29。共 59 个发行版，其中 26 个有桌面安装包；最新有包版本 0.4.0-rc.2。
+> 最后核查：2026-12-29。共 59 个发行版，其中 27 个有桌面安装包；最新有包版本 0.4.1-alpha.1。
 > 表中链接均为核查时实测 HTTP 200 的直链；新发行版会自动核实后追加。
 
 ## 拼接规则
@@ -33,7 +33,7 @@ latest 别名（官网下载按钮，指向当前版）：
 
 | 版本 | 包日期 | macOS arm64 | macOS x64 | Windows x64 | 说明 |
 |---|---|---|---|---|---|
-| 0.4.1-alpha.1 |  | — | — | — | 无桌面包 |
+| 0.4.1-alpha.1 | 2026-12-29 | [dmg](https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.4.1-alpha.1-mac-arm64.dmg) · [zip](https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.4.1-alpha.1-mac-arm64.zip) | — | [exe](https://download.deepseek.com/dsh-desk/bin/win-x64/deepseek-harness-0.4.1-alpha.1-win-x64.exe) | 仅不带 stable/ |
 | 0.4.0-rc.2 | 2026-12-29 | [dmg](https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.4.0-rc.2-mac-arm64.dmg) · [zip](https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.4.0-rc.2-mac-arm64.zip) | — | [exe](https://download.deepseek.com/dsh-desk/bin/win-x64/stable/deepseek-harness-0.4.0-rc.2-win-x64.exe) | 仅 stable/ |
 | 0.4.0-rc.1 | 2026-12-26 | [dmg](https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.4.0-rc.1-mac-arm64.dmg) · [zip](https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.4.0-rc.1-mac-arm64.zip) | — | [exe](https://download.deepseek.com/dsh-desk/bin/win-x64/stable/deepseek-harness-0.4.0-rc.1-win-x64.exe) | stable/ 与不带双份 |
 | 0.4.0-alpha.3 |  | — | — | — | 无桌面包 |

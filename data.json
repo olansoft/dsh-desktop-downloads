@@ -1,7 +1,32 @@
 [
  {
   "version": "0.4.1-alpha.1",
-  "files": []
+  "files": [
+   {
+    "arch": "mac-arm64",
+    "ext": "dmg",
+    "stable": false,
+    "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.4.1-alpha.1-mac-arm64.dmg",
+    "content_length": "287696934",
+    "last_modified": "Tue, 29 Dec 2026 14:08:23 GMT"
+   },
+   {
+    "arch": "mac-arm64",
+    "ext": "zip",
+    "stable": false,
+    "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.4.1-alpha.1-mac-arm64.zip",
+    "content_length": "376671544",
+    "last_modified": "Tue, 29 Dec 2026 14:11:16 GMT"
+   },
+   {
+    "arch": "win-x64",
+    "ext": "exe",
+    "stable": false,
+    "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/deepseek-harness-0.4.1-alpha.1-win-x64.exe",
+    "content_length": "313638304",
+    "last_modified": "Tue, 29 Dec 2026 14:05:26 GMT"
+   }
+  ]
  },
  {
   "version": "0.4.0-rc.2",
