@@ -1,0 +1,7 @@
+name = "dsh-downloads"
+main = "worker.js"
+compatibility_date = "2025-04-01"
+
+routes = [
+  { pattern = "dsh.olandev.com", custom_domain = true },
+]
