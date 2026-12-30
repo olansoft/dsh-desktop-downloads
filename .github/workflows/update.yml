@@ -1,10 +1,10 @@
 name: update
 
-# GitHub is the source of truth: crawl official releases + CDN hourly,
-# commit the refreshed list to this repo, then deploy the same files
-# to the Cloudflare Worker behind dsh.olandev.com.
-# Requires repo secrets CLOUDFLARE_API_TOKEN (Workers Scripts: Edit)
-# and CLOUDFLARE_ACCOUNT_ID; without them the deploy step is skipped.
+# GitHub is the source of truth: crawl official releases + CDN hourly
+# and commit the refreshed list to this repo. The Cloudflare Worker
+# behind dsh.olandev.com (worker.js) reads these files straight from
+# the repo with a 5-minute cache, so CI needs no Cloudflare credential
+# and there is no deploy step.
 
 on:
   schedule:
@@ -14,7 +14,6 @@ on:
     branches: [main]
     paths:
       - "scripts/**"
-      - "wrangler.toml"
       - ".github/workflows/update.yml"
 
 permissions:
@@ -40,23 +39,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md index.html data.json
           git diff --cached --quiet || { git commit -m "update download list [skip ci]"; git push; }
-      - name: Generate worker
-        run: python3 scripts/make_worker.py
-      - name: Check Cloudflare secrets
-        id: cf
-        env:
-          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: |
-          if [ -n "$CF_TOKEN" ]; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::CLOUDFLARE_API_TOKEN secret not set; skipping Worker deploy"
-          fi
-      - name: Deploy to Cloudflare Worker
-        if: steps.cf.outputs.ready == 'true'
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy

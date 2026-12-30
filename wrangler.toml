@@ -2,7 +2,5 @@ name = "dsh-downloads"
 main = "worker.js"
 compatibility_date = "2025-04-01"
 
-# No routes here on purpose: dsh.olandev.com is already attached to this
-# Worker as a custom domain in Cloudflare, and deploys only replace the
-# script. Keeping routes out lets the CI token hold a single permission
-# (Account > Workers Scripts > Edit) with no zone/DNS access.
+# Only for manual redeploys of worker.js (rare: it just proxies the repo).
+# No routes: dsh.olandev.com is already attached as a custom domain.
