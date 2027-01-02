@@ -2,7 +2,7 @@
 
 > 只收录 DeepSeek 官方原版（`download.deepseek.com`），不收社区版。
 > 主站：https://dsh.olandev.com/ ｜ GitHub 镜像：https://github.com/olansoft/dsh-desktop-downloads
-> 最后核查：2027-01-01。共 60 个发行版，其中 28 个有桌面安装包；最新有包版本 0.4.1-alpha.2。
+> 最后核查：2027-01-02。共 60 个发行版，其中 28 个有桌面安装包；最新有包版本 0.4.1-alpha.2。
 > 表中链接均为核查时实测 HTTP 200 的直链；新发行版会自动核实后追加。
 
 ## 拼接规则
