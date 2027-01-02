@@ -214,14 +214,6 @@
    },
    {
     "arch": "mac-arm64",
-    "ext": "dmg",
-    "stable": false,
-    "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.3.0-rc.5-mac-arm64.dmg",
-    "content_length": "287671719",
-    "last_modified": "Wed, 23 Dec 2026 09:49:56 GMT"
-   },
-   {
-    "arch": "mac-arm64",
     "ext": "zip",
     "stable": true,
     "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.3.0-rc.5-mac-arm64.zip",
@@ -435,22 +427,6 @@
  {
   "version": "0.2.2-rc.5",
   "files": [
-   {
-    "arch": "mac-arm64",
-    "ext": "dmg",
-    "stable": true,
-    "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/stable/deepseek-harness-0.2.2-rc.5-mac-arm64.dmg",
-    "content_length": "276235917",
-    "last_modified": "Wed, 18 Nov 2026 10:48:30 GMT"
-   },
-   {
-    "arch": "mac-arm64",
-    "ext": "dmg",
-    "stable": false,
-    "url": "https://download.deepseek.com/dsh-desk/bin/mac-arm64/deepseek-harness-0.2.2-rc.5-mac-arm64.dmg",
-    "content_length": "276237948",
-    "last_modified": "Wed, 18 Nov 2026 12:16:11 GMT"
-   },
    {
     "arch": "mac-arm64",
     "ext": "zip",
